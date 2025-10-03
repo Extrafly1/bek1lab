@@ -1,0 +1,123 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\OrdersSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BC3CE115-B91C-4A67-A5F2-2ACFF370AAD4}|WebApi\\WebApi.csproj|d:\\orderssolution\\webapi\\controllers\\v1\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC3CE115-B91C-4A67-A5F2-2ACFF370AAD4}|WebApi\\WebApi.csproj|solutionrelative:webapi\\controllers\\v1\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC3CE115-B91C-4A67-A5F2-2ACFF370AAD4}|WebApi\\WebApi.csproj|d:\\orderssolution\\webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC3CE115-B91C-4A67-A5F2-2ACFF370AAD4}|WebApi\\WebApi.csproj|solutionrelative:webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC3CE115-B91C-4A67-A5F2-2ACFF370AAD4}|WebApi\\WebApi.csproj|d:\\orderssolution\\webapi\\validators\\v1queryordersrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC3CE115-B91C-4A67-A5F2-2ACFF370AAD4}|WebApi\\WebApi.csproj|solutionrelative:webapi\\validators\\v1queryordersrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC3CE115-B91C-4A67-A5F2-2ACFF370AAD4}|WebApi\\WebApi.csproj|d:\\orderssolution\\webapi\\validators\\validatorfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC3CE115-B91C-4A67-A5F2-2ACFF370AAD4}|WebApi\\WebApi.csproj|solutionrelative:webapi\\validators\\validatorfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC3CE115-B91C-4A67-A5F2-2ACFF370AAD4}|WebApi\\WebApi.csproj|d:\\orderssolution\\webapi\\validators\\v1createorderrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC3CE115-B91C-4A67-A5F2-2ACFF370AAD4}|WebApi\\WebApi.csproj|solutionrelative:webapi\\validators\\v1createorderrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC3CE115-B91C-4A67-A5F2-2ACFF370AAD4}|WebApi\\WebApi.csproj|d:\\orderssolution\\webapi\\webapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BC3CE115-B91C-4A67-A5F2-2ACFF370AAD4}|WebApi\\WebApi.csproj|solutionrelative:webapi\\webapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\OrdersSolution\\WebApi\\Program.cs",
+              "RelativeDocumentMoniker": "WebApi\\Program.cs",
+              "ToolTip": "D:\\OrdersSolution\\WebApi\\Program.cs",
+              "RelativeToolTip": "WebApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T19:29:27.455Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "D:\\OrdersSolution\\WebApi\\Controllers\\V1\\OrderController.cs",
+              "RelativeDocumentMoniker": "WebApi\\Controllers\\V1\\OrderController.cs",
+              "ToolTip": "D:\\OrdersSolution\\WebApi\\Controllers\\V1\\OrderController.cs",
+              "RelativeToolTip": "WebApi\\Controllers\\V1\\OrderController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAwwIUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T22:00:18.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "V1QueryOrdersRequestValidator.cs",
+              "DocumentMoniker": "D:\\OrdersSolution\\WebApi\\Validators\\V1QueryOrdersRequestValidator.cs",
+              "RelativeDocumentMoniker": "WebApi\\Validators\\V1QueryOrdersRequestValidator.cs",
+              "ToolTip": "D:\\OrdersSolution\\WebApi\\Validators\\V1QueryOrdersRequestValidator.cs",
+              "RelativeToolTip": "WebApi\\Validators\\V1QueryOrdersRequestValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T21:58:01.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ValidatorFactory.cs",
+              "DocumentMoniker": "D:\\OrdersSolution\\WebApi\\Validators\\ValidatorFactory.cs",
+              "RelativeDocumentMoniker": "WebApi\\Validators\\ValidatorFactory.cs",
+              "ToolTip": "D:\\OrdersSolution\\WebApi\\Validators\\ValidatorFactory.cs",
+              "RelativeToolTip": "WebApi\\Validators\\ValidatorFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T21:57:02.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "V1CreateOrderRequestValidator.cs",
+              "DocumentMoniker": "D:\\OrdersSolution\\WebApi\\Validators\\V1CreateOrderRequestValidator.cs",
+              "RelativeDocumentMoniker": "WebApi\\Validators\\V1CreateOrderRequestValidator.cs",
+              "ToolTip": "D:\\OrdersSolution\\WebApi\\Validators\\V1CreateOrderRequestValidator.cs",
+              "RelativeToolTip": "WebApi\\Validators\\V1CreateOrderRequestValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T21:56:30.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WebApi",
+              "DocumentMoniker": "D:\\OrdersSolution\\WebApi\\WebApi.csproj",
+              "RelativeDocumentMoniker": "WebApi\\WebApi.csproj",
+              "ToolTip": "D:\\OrdersSolution\\WebApi\\WebApi.csproj*",
+              "RelativeToolTip": "WebApi\\WebApi.csproj*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-03T21:55:57.109Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

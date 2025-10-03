@@ -1,0 +1,11 @@
+D:\OrdersSolution\Models\bin\Debug\net9.0\Models.deps.json
+D:\OrdersSolution\Models\bin\Debug\net9.0\Models.dll
+D:\OrdersSolution\Models\bin\Debug\net9.0\Models.pdb
+D:\OrdersSolution\Models\obj\Debug\net9.0\Models.GeneratedMSBuildEditorConfig.editorconfig
+D:\OrdersSolution\Models\obj\Debug\net9.0\Models.AssemblyInfoInputs.cache
+D:\OrdersSolution\Models\obj\Debug\net9.0\Models.AssemblyInfo.cs
+D:\OrdersSolution\Models\obj\Debug\net9.0\Models.csproj.CoreCompileInputs.cache
+D:\OrdersSolution\Models\obj\Debug\net9.0\Models.dll
+D:\OrdersSolution\Models\obj\Debug\net9.0\refint\Models.dll
+D:\OrdersSolution\Models\obj\Debug\net9.0\Models.pdb
+D:\OrdersSolution\Models\obj\Debug\net9.0\ref\Models.dll
