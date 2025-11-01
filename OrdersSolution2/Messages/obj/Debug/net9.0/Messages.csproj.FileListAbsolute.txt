@@ -1,0 +1,11 @@
+D:\burp\OrdersSolution2\Messages\bin\Debug\net9.0\Messages.deps.json
+D:\burp\OrdersSolution2\Messages\bin\Debug\net9.0\Messages.dll
+D:\burp\OrdersSolution2\Messages\bin\Debug\net9.0\Messages.pdb
+D:\burp\OrdersSolution2\Messages\obj\Debug\net9.0\Messages.GeneratedMSBuildEditorConfig.editorconfig
+D:\burp\OrdersSolution2\Messages\obj\Debug\net9.0\Messages.AssemblyInfoInputs.cache
+D:\burp\OrdersSolution2\Messages\obj\Debug\net9.0\Messages.AssemblyInfo.cs
+D:\burp\OrdersSolution2\Messages\obj\Debug\net9.0\Messages.csproj.CoreCompileInputs.cache
+D:\burp\OrdersSolution2\Messages\obj\Debug\net9.0\Messages.dll
+D:\burp\OrdersSolution2\Messages\obj\Debug\net9.0\refint\Messages.dll
+D:\burp\OrdersSolution2\Messages\obj\Debug\net9.0\Messages.pdb
+D:\burp\OrdersSolution2\Messages\obj\Debug\net9.0\ref\Messages.dll

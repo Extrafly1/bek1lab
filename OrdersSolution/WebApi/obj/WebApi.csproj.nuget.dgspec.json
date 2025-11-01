@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Extrafly\\Desktop\\OrdersSolution\\WebApi\\WebApi.csproj": {}
+    "C:\\Users\\Extrafly\\Desktop\\bek1lab\\bek1lab\\OrdersSolution\\WebApi\\WebApi.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Extrafly\\Desktop\\OrdersSolution\\Migrations\\Migrations.csproj": {
+    "C:\\Users\\Extrafly\\Desktop\\bek1lab\\bek1lab\\OrdersSolution\\Migrations\\Migrations.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Extrafly\\Desktop\\OrdersSolution\\Migrations\\Migrations.csproj",
+        "projectUniqueName": "C:\\Users\\Extrafly\\Desktop\\bek1lab\\bek1lab\\OrdersSolution\\Migrations\\Migrations.csproj",
         "projectName": "Migrations",
-        "projectPath": "C:\\Users\\Extrafly\\Desktop\\OrdersSolution\\Migrations\\Migrations.csproj",
+        "projectPath": "C:\\Users\\Extrafly\\Desktop\\bek1lab\\bek1lab\\OrdersSolution\\Migrations\\Migrations.csproj",
         "packagesPath": "C:\\Users\\Extrafly\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Extrafly\\Desktop\\OrdersSolution\\Migrations\\obj\\",
+        "outputPath": "C:\\Users\\Extrafly\\Desktop\\bek1lab\\bek1lab\\OrdersSolution\\Migrations\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -64,14 +64,14 @@
         }
       }
     },
-    "C:\\Users\\Extrafly\\Desktop\\OrdersSolution\\Models\\Models.csproj": {
+    "C:\\Users\\Extrafly\\Desktop\\bek1lab\\bek1lab\\OrdersSolution\\Models\\Models.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Extrafly\\Desktop\\OrdersSolution\\Models\\Models.csproj",
+        "projectUniqueName": "C:\\Users\\Extrafly\\Desktop\\bek1lab\\bek1lab\\OrdersSolution\\Models\\Models.csproj",
         "projectName": "Models",
-        "projectPath": "C:\\Users\\Extrafly\\Desktop\\OrdersSolution\\Models\\Models.csproj",
+        "projectPath": "C:\\Users\\Extrafly\\Desktop\\bek1lab\\bek1lab\\OrdersSolution\\Models\\Models.csproj",
         "packagesPath": "C:\\Users\\Extrafly\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Extrafly\\Desktop\\OrdersSolution\\Models\\obj\\",
+        "outputPath": "C:\\Users\\Extrafly\\Desktop\\bek1lab\\bek1lab\\OrdersSolution\\Models\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -124,14 +124,14 @@
         }
       }
     },
-    "C:\\Users\\Extrafly\\Desktop\\OrdersSolution\\WebApi\\WebApi.csproj": {
+    "C:\\Users\\Extrafly\\Desktop\\bek1lab\\bek1lab\\OrdersSolution\\WebApi\\WebApi.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Extrafly\\Desktop\\OrdersSolution\\WebApi\\WebApi.csproj",
+        "projectUniqueName": "C:\\Users\\Extrafly\\Desktop\\bek1lab\\bek1lab\\OrdersSolution\\WebApi\\WebApi.csproj",
         "projectName": "WebApi",
-        "projectPath": "C:\\Users\\Extrafly\\Desktop\\OrdersSolution\\WebApi\\WebApi.csproj",
+        "projectPath": "C:\\Users\\Extrafly\\Desktop\\bek1lab\\bek1lab\\OrdersSolution\\WebApi\\WebApi.csproj",
         "packagesPath": "C:\\Users\\Extrafly\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Extrafly\\Desktop\\OrdersSolution\\WebApi\\obj\\",
+        "outputPath": "C:\\Users\\Extrafly\\Desktop\\bek1lab\\bek1lab\\OrdersSolution\\WebApi\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -153,11 +153,11 @@
           "net9.0": {
             "targetAlias": "net9.0",
             "projectReferences": {
-              "C:\\Users\\Extrafly\\Desktop\\OrdersSolution\\Migrations\\Migrations.csproj": {
-                "projectPath": "C:\\Users\\Extrafly\\Desktop\\OrdersSolution\\Migrations\\Migrations.csproj"
+              "C:\\Users\\Extrafly\\Desktop\\bek1lab\\bek1lab\\OrdersSolution\\Migrations\\Migrations.csproj": {
+                "projectPath": "C:\\Users\\Extrafly\\Desktop\\bek1lab\\bek1lab\\OrdersSolution\\Migrations\\Migrations.csproj"
               },
-              "C:\\Users\\Extrafly\\Desktop\\OrdersSolution\\Models\\Models.csproj": {
-                "projectPath": "C:\\Users\\Extrafly\\Desktop\\OrdersSolution\\Models\\Models.csproj"
+              "C:\\Users\\Extrafly\\Desktop\\bek1lab\\bek1lab\\OrdersSolution\\Models\\Models.csproj": {
+                "projectPath": "C:\\Users\\Extrafly\\Desktop\\bek1lab\\bek1lab\\OrdersSolution\\Models\\Models.csproj"
               }
             }
           }

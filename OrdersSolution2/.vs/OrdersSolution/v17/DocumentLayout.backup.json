@@ -1,0 +1,224 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\burp\\OrdersSolution2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{225E7159-B284-440B-9FAB-957D36F5C409}|Consumer\\Consumer.csproj|d:\\burp\\orderssolution2\\consumer\\clients\\omsclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{225E7159-B284-440B-9FAB-957D36F5C409}|Consumer\\Consumer.csproj|solutionrelative:consumer\\clients\\omsclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC3CE115-B91C-4A67-A5F2-2ACFF370AAD4}|WebApi\\WebApi.csproj|d:\\burp\\orderssolution2\\webapi\\controllers\\v1\\auditlogordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC3CE115-B91C-4A67-A5F2-2ACFF370AAD4}|WebApi\\WebApi.csproj|solutionrelative:webapi\\controllers\\v1\\auditlogordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{225E7159-B284-440B-9FAB-957D36F5C409}|Consumer\\Consumer.csproj|d:\\burp\\orderssolution2\\consumer\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{225E7159-B284-440B-9FAB-957D36F5C409}|Consumer\\Consumer.csproj|solutionrelative:consumer\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC3CE115-B91C-4A67-A5F2-2ACFF370AAD4}|WebApi\\WebApi.csproj|d:\\burp\\orderssolution2\\webapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BC3CE115-B91C-4A67-A5F2-2ACFF370AAD4}|WebApi\\WebApi.csproj|solutionrelative:webapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC3CE115-B91C-4A67-A5F2-2ACFF370AAD4}|WebApi\\WebApi.csproj|d:\\burp\\orderssolution2\\webapi\\bll\\services\\auditlogorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC3CE115-B91C-4A67-A5F2-2ACFF370AAD4}|WebApi\\WebApi.csproj|solutionrelative:webapi\\bll\\services\\auditlogorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC3CE115-B91C-4A67-A5F2-2ACFF370AAD4}|WebApi\\WebApi.csproj|d:\\burp\\orderssolution2\\webapi\\dal\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC3CE115-B91C-4A67-A5F2-2ACFF370AAD4}|WebApi\\WebApi.csproj|solutionrelative:webapi\\dal\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC3CE115-B91C-4A67-A5F2-2ACFF370AAD4}|WebApi\\WebApi.csproj|d:\\burp\\orderssolution2\\webapi\\dal\\repositories\\auditlogorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC3CE115-B91C-4A67-A5F2-2ACFF370AAD4}|WebApi\\WebApi.csproj|solutionrelative:webapi\\dal\\repositories\\auditlogorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC3CE115-B91C-4A67-A5F2-2ACFF370AAD4}|WebApi\\WebApi.csproj|d:\\burp\\orderssolution2\\webapi\\dal\\models\\v1auditlogorderdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC3CE115-B91C-4A67-A5F2-2ACFF370AAD4}|WebApi\\WebApi.csproj|solutionrelative:webapi\\dal\\models\\v1auditlogorderdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC3CE115-B91C-4A67-A5F2-2ACFF370AAD4}|WebApi\\WebApi.csproj|d:\\burp\\orderssolution2\\webapi\\dal\\interfaces\\iauditlogorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC3CE115-B91C-4A67-A5F2-2ACFF370AAD4}|WebApi\\WebApi.csproj|solutionrelative:webapi\\dal\\interfaces\\iauditlogorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC3CE115-B91C-4A67-A5F2-2ACFF370AAD4}|WebApi\\WebApi.csproj|d:\\burp\\orderssolution2\\webapi\\validators\\v1auditlogorderrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC3CE115-B91C-4A67-A5F2-2ACFF370AAD4}|WebApi\\WebApi.csproj|solutionrelative:webapi\\validators\\v1auditlogorderrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0795A746-050F-4279-8BBB-D272307BE324}|Messages\\Messages.csproj|d:\\burp\\orderssolution2\\messages\\ordercreatedmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0795A746-050F-4279-8BBB-D272307BE324}|Messages\\Messages.csproj|solutionrelative:messages\\ordercreatedmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{225E7159-B284-440B-9FAB-957D36F5C409}|Consumer\\Consumer.csproj|d:\\burp\\orderssolution2\\consumer\\consumers\\omsordercreatedconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{225E7159-B284-440B-9FAB-957D36F5C409}|Consumer\\Consumer.csproj|solutionrelative:consumer\\consumers\\omsordercreatedconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OmsClient.cs",
+              "DocumentMoniker": "D:\\burp\\OrdersSolution2\\Consumer\\Clients\\OmsClient.cs",
+              "RelativeDocumentMoniker": "Consumer\\Clients\\OmsClient.cs",
+              "ToolTip": "D:\\burp\\OrdersSolution2\\Consumer\\Clients\\OmsClient.cs",
+              "RelativeToolTip": "Consumer\\Clients\\OmsClient.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAADwvxwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T20:01:00.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\burp\\OrdersSolution2\\Consumer\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Consumer\\appsettings.Development.json",
+              "ToolTip": "D:\\burp\\OrdersSolution2\\Consumer\\appsettings.Development.json",
+              "RelativeToolTip": "Consumer\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-30T19:58:11.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\burp\\OrdersSolution2\\WebApi\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "WebApi\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\burp\\OrdersSolution2\\WebApi\\Properties\\launchSettings.json",
+              "RelativeToolTip": "WebApi\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-30T19:57:41.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuditLogOrderService.cs",
+              "DocumentMoniker": "D:\\burp\\OrdersSolution2\\WebApi\\BLL\\Services\\AuditLogOrderService.cs",
+              "RelativeDocumentMoniker": "WebApi\\BLL\\Services\\AuditLogOrderService.cs",
+              "ToolTip": "D:\\burp\\OrdersSolution2\\WebApi\\BLL\\Services\\AuditLogOrderService.cs",
+              "RelativeToolTip": "WebApi\\BLL\\Services\\AuditLogOrderService.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAUwEYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T19:56:15.501Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuditLogOrderController.cs",
+              "DocumentMoniker": "D:\\burp\\OrdersSolution2\\WebApi\\Controllers\\V1\\AuditLogOrderController.cs",
+              "RelativeDocumentMoniker": "WebApi\\Controllers\\V1\\AuditLogOrderController.cs",
+              "ToolTip": "D:\\burp\\OrdersSolution2\\WebApi\\Controllers\\V1\\AuditLogOrderController.cs",
+              "RelativeToolTip": "WebApi\\Controllers\\V1\\AuditLogOrderController.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAswEsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T19:56:04.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "D:\\burp\\OrdersSolution2\\WebApi\\DAL\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "WebApi\\DAL\\UnitOfWork.cs",
+              "ToolTip": "D:\\burp\\OrdersSolution2\\WebApi\\DAL\\UnitOfWork.cs",
+              "RelativeToolTip": "WebApi\\DAL\\UnitOfWork.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAADwvzsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T19:55:52.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuditLogOrderRepository.cs",
+              "DocumentMoniker": "D:\\burp\\OrdersSolution2\\WebApi\\DAL\\Repositories\\AuditLogOrderRepository.cs",
+              "RelativeDocumentMoniker": "WebApi\\DAL\\Repositories\\AuditLogOrderRepository.cs",
+              "ToolTip": "D:\\burp\\OrdersSolution2\\WebApi\\DAL\\Repositories\\AuditLogOrderRepository.cs",
+              "RelativeToolTip": "WebApi\\DAL\\Repositories\\AuditLogOrderRepository.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAIwDQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T19:55:44.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "V1AuditLogOrderDal.cs",
+              "DocumentMoniker": "D:\\burp\\OrdersSolution2\\WebApi\\DAL\\Models\\V1AuditLogOrderDal.cs",
+              "RelativeDocumentMoniker": "WebApi\\DAL\\Models\\V1AuditLogOrderDal.cs",
+              "ToolTip": "D:\\burp\\OrdersSolution2\\WebApi\\DAL\\Models\\V1AuditLogOrderDal.cs",
+              "RelativeToolTip": "WebApi\\DAL\\Models\\V1AuditLogOrderDal.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA7wBsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T19:55:37.884Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IAuditLogOrderRepository.cs",
+              "DocumentMoniker": "D:\\burp\\OrdersSolution2\\WebApi\\DAL\\Interfaces\\IAuditLogOrderRepository.cs",
+              "RelativeDocumentMoniker": "WebApi\\DAL\\Interfaces\\IAuditLogOrderRepository.cs",
+              "ToolTip": "D:\\burp\\OrdersSolution2\\WebApi\\DAL\\Interfaces\\IAuditLogOrderRepository.cs",
+              "RelativeToolTip": "WebApi\\DAL\\Interfaces\\IAuditLogOrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T19:55:29.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "V1AuditLogOrderRequestValidator.cs",
+              "DocumentMoniker": "D:\\burp\\OrdersSolution2\\WebApi\\Validators\\V1AuditLogOrderRequestValidator.cs",
+              "RelativeDocumentMoniker": "WebApi\\Validators\\V1AuditLogOrderRequestValidator.cs",
+              "ToolTip": "D:\\burp\\OrdersSolution2\\WebApi\\Validators\\V1AuditLogOrderRequestValidator.cs",
+              "RelativeToolTip": "WebApi\\Validators\\V1AuditLogOrderRequestValidator.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAUwCUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T19:55:19.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OrderCreatedMessage.cs",
+              "DocumentMoniker": "D:\\burp\\OrdersSolution2\\Messages\\OrderCreatedMessage.cs",
+              "RelativeDocumentMoniker": "Messages\\OrderCreatedMessage.cs",
+              "ToolTip": "D:\\burp\\OrdersSolution2\\Messages\\OrderCreatedMessage.cs",
+              "RelativeToolTip": "Messages\\OrderCreatedMessage.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAgwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T19:54:47.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "OmsOrderCreatedConsumer.cs",
+              "DocumentMoniker": "D:\\burp\\OrdersSolution2\\Consumer\\Consumers\\OmsOrderCreatedConsumer.cs",
+              "RelativeDocumentMoniker": "Consumer\\Consumers\\OmsOrderCreatedConsumer.cs",
+              "ToolTip": "D:\\burp\\OrdersSolution2\\Consumer\\Consumers\\OmsOrderCreatedConsumer.cs",
+              "RelativeToolTip": "Consumer\\Consumers\\OmsOrderCreatedConsumer.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAUwFgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T19:54:54.1Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

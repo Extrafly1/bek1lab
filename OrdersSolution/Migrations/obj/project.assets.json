@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Extrafly\\Desktop\\OrdersSolution\\Migrations\\Migrations.csproj",
+      "projectUniqueName": "C:\\Users\\Extrafly\\Desktop\\bek1lab\\bek1lab\\OrdersSolution\\Migrations\\Migrations.csproj",
       "projectName": "Migrations",
-      "projectPath": "C:\\Users\\Extrafly\\Desktop\\OrdersSolution\\Migrations\\Migrations.csproj",
+      "projectPath": "C:\\Users\\Extrafly\\Desktop\\bek1lab\\bek1lab\\OrdersSolution\\Migrations\\Migrations.csproj",
       "packagesPath": "C:\\Users\\Extrafly\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Extrafly\\Desktop\\OrdersSolution\\Migrations\\obj\\",
+      "outputPath": "C:\\Users\\Extrafly\\Desktop\\bek1lab\\bek1lab\\OrdersSolution\\Migrations\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

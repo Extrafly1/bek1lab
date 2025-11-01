@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Extrafly\\Desktop\\OrdersSolution\\Models\\Models.csproj",
+      "projectUniqueName": "C:\\Users\\Extrafly\\Desktop\\bek1lab\\bek1lab\\OrdersSolution\\Models\\Models.csproj",
       "projectName": "Models",
-      "projectPath": "C:\\Users\\Extrafly\\Desktop\\OrdersSolution\\Models\\Models.csproj",
+      "projectPath": "C:\\Users\\Extrafly\\Desktop\\bek1lab\\bek1lab\\OrdersSolution\\Models\\Models.csproj",
       "packagesPath": "C:\\Users\\Extrafly\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Extrafly\\Desktop\\OrdersSolution\\Models\\obj\\",
+      "outputPath": "C:\\Users\\Extrafly\\Desktop\\bek1lab\\bek1lab\\OrdersSolution\\Models\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
